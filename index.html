@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شركة أصيل للشنط</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>شركة أصيل</h1>
+    <p>لتصنيع الشنط البلاستيك</p>
+</header>
+
+<main class="container">
+
+    <div class="welcome">
+        <h2>اطلب شنطتك بنفسك</h2>
+        <p>اختار المواصفات المناسبة ليك وسجل طلبك بسهولة</p>
+    </div>
+
+    <form id="orderForm">
+
+        <h3>بيانات العميل</h3>
+
+        <label>اسم العميل</label>
+        <input type="text" id="customerName" placeholder="اكتب اسمك" required>
+
+        <label>رقم الموبايل</label>
+        <input type="tel" id="phone" placeholder="01xxxxxxxxx" required>
+
+        <h3>مواصفات الشنطة</h3>
+
+        <label>1- نوع الشنطة</label>
+        <select id="bagType" required>
+            <option value="">اختر نوع الشنطة</option>
+            <option>شنطة تيشيرت</option>
+            <option>شنطة كلوة</option>
+            <option>شنطة حمالة</option>
+            <option>شنطة رول</option>
+            <option>نوع آخر</option>
+        </select>
+
+        <label>2- نوع اليد</label>
+        <select id="handle" required>
+            <option value="">اختر نوع اليد</option>
+            <option>حمالة</option>
+            <option>كلوة</option>
+        </select>
+
+        <label>3- نوع الكسرة</label>
+        <select id="fold" required>
+            <option value="">اختر نوع الكسرة</option>
+            <option>كسرة من الجنب</option>
+            <option>كسرة من تحت</option>
+            <option>بدون كسرة</option>
+        </select>
+
+        <label>4- اللون</label>
+        <select id="color" required>
+            <option value="">اختر اللون</option>
+            <option>أبيض</option>
+            <option>أسود</option>
+            <option>أحمر</option>
+            <option>أزرق</option>
+            <option>لبني</option>
+            <option>كحلي</option>
+            <option>أخضر</option>
+            <option>أصفر</option>
+            <option>برتقالي</option>
+            <option>وردي</option>
+            <option>شفاف</option>
+            <option>لون آخر</option>
+        </select>
+
+        <label>5- الطباعة</label>
+        <select id="printing" required>
+            <option value="">اختر نوع الطباعة</option>
+            <option>وش وظهر</option>
+            <option>وش فقط</option>
+            <option>بدون طباعة</option>
+        </select>
+
+        <h3>مقاسات الشنطة</h3>
+
+        <div class="dimensions">
+            <div>
+                <label>6- الطول (سم)</label>
+                <input type="number" id="length" min="1" placeholder="الطول" required>
+            </div>
+
+            <div>
+                <label>العرض (سم)</label>
+                <input type="number" id="width" min="1" placeholder="العرض" required>
+            </div>
+        </div>
+
+        <h3>تفاصيل الطلب</h3>
+
+        <label>الكمية المطلوبة</label>
+        <input type="number" id="quantity" min="1" placeholder="مثلاً 1000" required>
+
+        <label>ملاحظات إضافية (اختياري)</label>
+        <textarea id="notes" placeholder="اكتب أي تفاصيل إضافية"></textarea>
+
+        <button type="submit">إرسال الطلب عبر واتساب</button>
+
+    </form>
+
+    <div id="result" class="result"></div>
+
+</main>
+
+<footer>
+    <p>جميع الحقوق محفوظة © شركة أصيل</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
